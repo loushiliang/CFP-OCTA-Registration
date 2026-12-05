@@ -18,6 +18,8 @@ Email for dataset application: loushiliang@126.com.
 
 # Paper citation:  
 
+The proposed method is abbreviated as TSPHR (Three-Stage Progressive High-Precision Registration).
+
 《A Three-Stage Progressive High-Precision Registration Method Based on Color Fundus Photography and Optical Coherence Tomography Angiography》
 Paper submission in progress .....
 
